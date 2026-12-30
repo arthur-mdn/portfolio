@@ -1,4 +1,5 @@
 import Head from "next/head";
+import Image from "next/image";
 import Link from "next/link";
 import { useProjectsLibraryState } from "../components/ProjectsLibraryState";
 import { FaArrowRight, FaChevronDown, FaTriangleExclamation } from "react-icons/fa6";
@@ -34,7 +35,12 @@ function ProjectCard({ project }) {
   return (
     <Link href={`/projet/${project.slug}`} className="library-card">
       <div className="library-card-media">
-        <img src={`/${project.image}`} alt={project.name} />
+        <Image
+          src={`/${project.image}`}
+          alt={project.name}
+          fill
+          sizes="(max-width: 480px) 100vw, (max-width: 780px) 50vw, (max-width: 1100px) 33vw, (max-width: 1380px) 25vw, 322px"
+        />
         {project.disclaimer && (
           <span
             className="project-card-warning"

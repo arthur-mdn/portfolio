@@ -8,7 +8,7 @@ const projects = JSON.parse(readFileSync("data/projects.json"));
 const articles = JSON.parse(readFileSync("data/articles.json"));
 
 function wrapText(font, text, maxWidth) {
-  const words = text.split(" ");
+  const words = text.trim().split(/\s+/);
   const lines = [];
   let currentLine = words[0];
 

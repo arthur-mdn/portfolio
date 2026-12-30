@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Script from "next/script";
 
 export default function TurnstileWidget({ onToken }) {
@@ -41,7 +41,7 @@ export default function TurnstileWidget({ onToken }) {
     };
   }, [siteKey]);
 
-  function renderWidget() {
+  const renderWidget = useCallback(() => {
     if (!siteKey || !window.turnstile || !containerRef.current) return;
     if (widgetIdRef.current != null) return;
 
@@ -51,14 +51,10 @@ export default function TurnstileWidget({ onToken }) {
       "expired-callback": () => onTokenRef.current?.(""),
       "error-callback": () => onTokenRef.current?.(""),
     });
-  }
+  }, [siteKey]);
 
   useEffect(() => {
-    if (!siteKey) return;
-
-    if (window.turnstile) {
-      renderWidget();
-    }
+    renderWidget();
 
     return () => {
       if (widgetIdRef.current != null && window.turnstile) {
@@ -66,7 +62,7 @@ export default function TurnstileWidget({ onToken }) {
         widgetIdRef.current = null;
       }
     };
-  }, [siteKey]);
+  }, [renderWidget]);
 
   if (configError) {
     return (

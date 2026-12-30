@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
+import Image from "next/image";
 import { FiMonitor, FiSmartphone, FiCheck, FiArrowRight, FiServer, FiLock, FiDatabase } from "react-icons/fi";
 
 const MODULES = [
@@ -59,7 +60,9 @@ function BeforeAfterCompare() {
           if (event.key === "ArrowRight") setSplit((value) => Math.min(100, value + 5));
         }}
       >
-        <img
+        <Image
+          fill
+          sizes="(max-width: 700px) 100vw, (max-width: 1380px) 50vw, 642px"
           className="deliverable-compare-img deliverable-compare-img-after"
           src="/projects/edissyum-apres.webp"
           alt="Site Edissyum après refonte"
@@ -69,7 +72,9 @@ function BeforeAfterCompare() {
           className="deliverable-compare-before-wrap"
           style={{ clipPath: `inset(0 ${100 - split}% 0 0)` }}
         >
-          <img
+          <Image
+            fill
+            sizes="(max-width: 700px) 100vw, (max-width: 1380px) 50vw, 642px"
             className="deliverable-compare-img deliverable-compare-img-before"
             src="/projects/edissyum-avant.webp"
             alt="Site Edissyum avant refonte"

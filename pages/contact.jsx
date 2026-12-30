@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import Head from "next/head";
 import Link from "next/link";
 import { useRouter } from "next/router";
@@ -37,14 +37,9 @@ function ContactForm() {
   const router = useRouter();
   const [status, setStatus] = useState("idle");
   const [error, setError] = useState("");
-  const [subject, setSubject] = useState(DEFAULT_SUBJECT);
+  const initialSubject = resolveSubject(router.query.sujet);
   const [turnstileToken, setTurnstileToken] = useState("");
   const [turnstileKey, setTurnstileKey] = useState(0);
-
-  useEffect(() => {
-    if (!router.isReady) return;
-    setSubject(resolveSubject(router.query.sujet));
-  }, [router.isReady, router.query.sujet]);
 
   function resetTurnstile() {
     setTurnstileToken("");
@@ -116,8 +111,8 @@ function ContactForm() {
           id="subject"
           name="subject"
           required
-          value={subject}
-          onChange={(event) => setSubject(event.target.value)}
+          key={initialSubject}
+          defaultValue={initialSubject}
         >
           {SUBJECT_OPTIONS.map((option) => (
             <option key={option.value} value={option.value}>

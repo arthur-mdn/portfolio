@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import Head from "next/head";
+import Image from "next/image";
 import Link from "next/link";
 import articlesData from "../../data/articles.json";
 import ReactMarkdown from "react-markdown";
@@ -133,8 +134,8 @@ function ArticlePage({ article }) {
                     <div className={"fc g0-5 fw-w jc-sb"} style={{maxWidth: "900px"}}>
                         <div className="article-meta BP_card">
                             <div className={"fr g0-5 ai-c"}>
-                                <img src={`/${article.author.profile_image}`} alt={article.author.name}
-                                     className="author-image"/>
+                                <Image src={`/${article.author.profile_image}`} alt={article.author.name}
+                                       width={40} height={40} className="author-image"/>
                                 <div className={"fc"}>
                                     <h4>{article.author.name}</h4>
                                     <p>{article.author.bio}</p>
@@ -168,7 +169,8 @@ function ArticlePage({ article }) {
                         {comments.map(comment => (
                             <div key={comment.id} className="comment fc g0-5">
                                 <div className={"fr g0-5"}>
-                                    <img src={`/${comment.author_profile_image}`} alt={comment.author}/>
+                                    <Image src={`/${comment.author_profile_image}`} alt={comment.author}
+                                           width={40} height={40}/>
                                     <div className={"fc"}>
                                         <h4>{comment.author}</h4>
                                         <time dateTime={comment.date} className={"o0-5 fs0-8"}>{formatDate(comment.date)}</time>
@@ -220,14 +222,16 @@ function ArticlePage({ article }) {
                                     <div className={`BS_card featured`}
                                          key={relatedArticle.id}
                                          style={{width: '100%'}}>
-                                        <img src={`/${relatedArticle.cover_image}`} alt={relatedArticle.title}/>
+                                        <Image src={`/${relatedArticle.cover_image}`} alt={relatedArticle.title}
+                                               width={300} height={300} sizes="(max-width: 768px) 100vw, 300px"/>
                                         <div className="content">
                                             <div className="article-meta BP_card">
                                                 <div className={"fr g0-5 ai-c"}>
-                                                    <img src={`/${relatedArticle.author.profile_image}`}
-                                                         alt={relatedArticle.author.name}
-                                                         className="author-image"
-                                                         style={{width: "40px", height: "40px"}}/>
+                                                    <Image src={`/${relatedArticle.author.profile_image}`}
+                                                           alt={relatedArticle.author.name}
+                                                           width={40} height={40}
+                                                           className="author-image"
+                                                           style={{width: "40px", height: "40px"}}/>
                                                     <div className={"fc"}>
                                                         <h4>{relatedArticle.author.name}</h4>
                                                         <p>{relatedArticle.author.bio}</p>

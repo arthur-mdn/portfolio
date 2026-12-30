@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export default function ServiceRelated({ related, experienceProof }) {
@@ -20,7 +21,12 @@ export default function ServiceRelated({ related, experienceProof }) {
                 className="svc-related-card"
               >
                 <div className="svc-related-media">
-                  <img src={`/${project.image}`} alt={project.name} />
+                  <Image
+                    src={`/${project.image}`}
+                    alt={project.name}
+                    fill
+                    sizes="(max-width: 720px) 100vw, (max-width: 1000px) 50vw, (max-width: 1380px) 33vw, 430px"
+                  />
                   <span>{project.type}</span>
                 </div>
                 <div className="svc-related-body">

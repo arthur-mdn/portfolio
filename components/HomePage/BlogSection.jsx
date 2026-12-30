@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FaArrowRight, FaRegCalendar } from "react-icons/fa6";
 import articlesData from "../../data/articles.json";
@@ -46,7 +47,12 @@ export default function BlogSection({ limit = 3, showIntro = true }) {
               className="project-card project-card-compact"
             >
               <div className="project-card-media project-card-media-sm">
-                <img src={`/${article.cover_image}`} alt={article.title} />
+                <Image
+                  src={`/${article.cover_image}`}
+                  alt={article.title}
+                  fill
+                  sizes="(max-width: 900px) 100vw, (max-width: 1380px) 33vw, 428px"
+                />
                 <span className="project-card-cat">{article.category}</span>
               </div>
               <div className="project-card-body">

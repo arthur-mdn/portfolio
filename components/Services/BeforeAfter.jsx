@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useRef, useState } from "react";
+import Image from "next/image";
 
 export default function BeforeAfter() {
   const [split, setSplit] = useState(52);
@@ -50,7 +51,10 @@ export default function BeforeAfter() {
           if (event.key === "ArrowRight") setSplit((value) => Math.min(100, value + 5));
         }}
       >
-        <img
+        <Image
+          fill
+          sizes="(max-width: 720px) 100vw, (max-width: 1380px) 45vw, 578px"
+          loading="eager"
           className="svc-ba-img svc-ba-img-after"
           src="/projects/privateevents-apres.webp"
           alt=""
@@ -60,7 +64,10 @@ export default function BeforeAfter() {
           className="svc-ba-before-wrap"
           style={{ clipPath: `inset(0 ${100 - split}% 0 0)` }}
         >
-          <img
+          <Image
+            fill
+            sizes="(max-width: 720px) 100vw, (max-width: 1380px) 45vw, 578px"
+            loading="eager"
             className="svc-ba-img svc-ba-img-before"
             src="/projects/privateevents-avant.webp"
             alt=""

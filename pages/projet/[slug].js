@@ -321,11 +321,15 @@ function ProjectPage({ project }) {
                     rel="noopener noreferrer"
                   >
                     <p>{video.title}</p>
-                    <img
+                    <Image
                       src={video.image}
                       alt={video.title}
+                      width={320}
+                      height={180}
+                      unoptimized
                       style={{
                         width: "300px",
+                        height: "auto",
                         aspectRatio: "16/9",
                         objectFit: "cover",
                         borderRadius: "0.5rem",
