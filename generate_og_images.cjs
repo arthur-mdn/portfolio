@@ -45,6 +45,18 @@ async function generateOGImages() {
   const descriptionFont = await loadFont(SANS_16_BLACK);
 
   for (const project of projects) {
+    const outputRel = ogRelativePath(project.image);
+    const outputAbs = path.join("public/ogs", outputRel);
+    mkdirSync(path.dirname(outputAbs), { recursive: true });
+
+    if (project.ogLayout === "cover") {
+      await sharp(path.join("public", project.image))
+        .resize(1200, 630, { fit: "cover" })
+        .png()
+        .toFile(outputAbs);
+      continue;
+    }
+
     const template = await Jimp.read("public/others/template_og.png");
     const projectImage = await readImageForJimp(project.image);
 
@@ -74,9 +86,6 @@ async function generateOGImages() {
       maxWidth,
     });
 
-    const outputRel = ogRelativePath(project.image);
-    const outputAbs = path.join("public/ogs", outputRel);
-    mkdirSync(path.dirname(outputAbs), { recursive: true });
     await template.write(outputAbs);
   }
 }

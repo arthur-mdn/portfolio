@@ -144,6 +144,11 @@ function ProjectPage({ project }) {
               <p className="project-case-date">{formatDate(project.date)} · Arthur Mondon</p>
               <div className="hero-actions">
                 {presentation?.gallery && <a href="#project-gallery-title" className="btn btn-primary">Voir l’application <FaArrowRight aria-hidden="true" /></a>}
+                {project.privacyPolicy && (
+                  <Link href={project.privacyPolicy} className="btn btn-secondary">
+                    Politique de confidentialité
+                  </Link>
+                )}
                 {project.link && <a href={project.link} target="_blank" rel="noopener noreferrer" className="btn btn-secondary">{project.linkLabel || "Voir le projet"} <FaArrowUpRightFromSquare aria-hidden="true" /></a>}
                 {project.accessOnRequest && <Link href="/contact" className="btn btn-secondary">Demander un accès</Link>}
               </div>
@@ -238,7 +243,9 @@ function ProjectPage({ project }) {
                         </table>
                       </div>
                     )}
-                    {section.key === "features" && presentation?.gallery && <ProjectGallery items={presentation.gallery} />}
+                    {section.key === "features" && presentation?.gallery && (
+                      <ProjectGallery title={presentation.galleryTitle} items={presentation.gallery} />
+                    )}
                   </section>
                 ))}
             </div>

@@ -1,5 +1,68 @@
 [
   {
+    "id": 43,
+    "name": "Conso mobile pour YouPrice",
+    "slug": "youprice-conso-ios",
+    "summary": "Retrouver sa consommation Internet, ses SMS et ses appels directement sur l’écran d’accueil ou l’écran verrouillé de son iPhone.",
+    "description": "Retrouver sa consommation Internet, ses SMS et ses appels directement sur l’écran d’accueil ou l’écran verrouillé de son iPhone.\n\nCombien de Go me reste-t-il ce mois-ci ? Pour le savoir, je devais à chaque fois me reconnecter à l’espace client YouPrice et parfois attendre un code par e-mail. Une fois connecté, je perdais encore du temps à chercher le suivi de ma ligne dans une interface vieillissante où j’avais du mal à me repérer.\nJe trouvais ce parcours bien long et rébarbatif pour obtenir un seul chiffre. C’est ce qui m’a donné envie de l’afficher directement sur l’écran d’accueil de mon iPhone, dans un widget.\n\nAprès la connexion à l’espace client, l’utilisateur choisit sa ligne et retrouve ses compteurs dans l’application. Il peut prévisualiser les quatre formats de widgets avant de les ajouter à son écran.\nChaque widget se règle séparément. Je peux par exemple garder le solde de mon forfait Internet sur l’écran verrouillé et le détail des trois compteurs sur l’écran d’accueil. En déplacement, je peux aussi afficher l’enveloppe commune à l’Union européenne et aux DOM.",
+    "image": "projects/youprice-conso.webp",
+    "ogLayout": "cover",
+    "link": "",
+    "github": "",
+    "youtube": [],
+    "technos": [
+      110,
+      401
+    ],
+    "tags": [],
+    "date": "2026-12-29",
+    "status": "development",
+    "type": "Application mobile",
+    "interesting": true,
+    "facts": [
+      {
+        "label": "Origine",
+        "value": "Un besoin personnel"
+      },
+      {
+        "label": "Widgets",
+        "value": "Deux formats par écran"
+      },
+      {
+        "label": "Intervention",
+        "value": "Conception et développement en autonomie"
+      },
+      {
+        "label": "Données",
+        "value": "Échanges directs avec YouPrice"
+      }
+    ],
+    "context": "Combien de Go me reste-t-il ce mois-ci ? Pour le savoir, je devais à chaque fois me reconnecter à l’espace client YouPrice et parfois attendre un code par e-mail. Une fois connecté, je perdais encore du temps à chercher le suivi de ma ligne dans une interface vieillissante où j’avais du mal à me repérer.\nJe trouvais ce parcours bien long et rébarbatif pour obtenir un seul chiffre. C’est ce qui m’a donné envie de l’afficher directement sur l’écran d’accueil de mon iPhone, dans un widget.",
+    "need": "Sur un forfait de 100 Go, certains préfèrent lire « 32,4 Go consommés », d’autres « 67,6 Go restants ». Je voulais laisser le choix à chacun, tout en gardant un widget lisible jusque dans le plus petit format.",
+    "role": "J’ai conçu l’interface et développé l’application en SwiftUI, ainsi que les widgets avec WidgetKit. Pour l’icône, j’ai repris deux éléments de l’interface, la jauge circulaire et les barres de réseau.",
+    "solution": "Après la connexion à l’espace client, l’utilisateur choisit sa ligne et retrouve ses compteurs dans l’application. Il peut prévisualiser les quatre formats de widgets avant de les ajouter à son écran.\nChaque widget se règle séparément. Je peux par exemple garder le solde de mon forfait Internet sur l’écran verrouillé et le détail des trois compteurs sur l’écran d’accueil. En déplacement, je peux aussi afficher l’enveloppe commune à l’Union européenne et aux DOM.",
+    "features": [
+      "Suivi du volume Internet, du nombre de SMS et de la durée des appels, avec les plafonds disponibles",
+      "Choix de la ligne et de la zone pour chaque widget",
+      "Affichage de la consommation ou du solde, en Mo ou en Go pour Internet",
+      "Vue compacte regroupant les trois compteurs",
+      "Widgets petit et moyen sur l’écran d’accueil, rond et rectangulaire sur l’écran verrouillé",
+      "Aperçu des widgets dans l’application et prise en charge du mode sombre"
+    ],
+    "result": "Je peux consulter le dernier relevé sans ouvrir l’application. En touchant le widget, je retrouve directement la ligne et le compteur concernés. J’ai conservé l’heure du relevé sur l’écran d’accueil, car l’actualisation dépend à la fois de YouPrice et d’iOS.\nJ’ai développé ce projet à titre personnel, indépendamment de YouPrice. Pour une question sur l’application ou les widgets, vous pouvez [me contacter](/projet/youprice-conso-ios/politique-de-confidentialite#assistance).",
+    "challenges": "Sur le petit widget, une barre suffit. Sur le moyen, le cercle laisse assez de place pour inscrire la valeur et son unité au centre. J’ai fait en sorte que la jauge représente toujours le chiffre mis en avant, qu’il s’agisse du volume consommé ou du volume restant.\nL’application et les widgets partagent le même code pour interpréter les relevés. Un plafond illimité, une donnée indisponible et une consommation nulle ont chacun leur propre affichage. La connexion passe par le portail YouPrice dans une vue WebKit. Les widgets utilisent la session conservée sur l’appareil, sans serveur intermédiaire.",
+    "relatedProjects": [
+      {
+        "slug": "fidelity-wallet-ios-app",
+        "reason": "Une autre application iOS née d’un besoin personnel, pour retrouver rapidement ses cartes de fidélité au passage en caisse."
+      }
+    ],
+    "relatedServices": [
+      "applications-natives-ios-macos"
+    ],
+    "privacyPolicy": "/projet/youprice-conso-ios/politique-de-confidentialite"
+  },
+  {
     "id": 42,
     "name": "Animated Background",
     "slug": "animated-background",

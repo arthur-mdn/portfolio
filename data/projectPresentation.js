@@ -32,7 +32,36 @@ export function getProjectContext(project) {
 }
 
 export const PROJECT_VISUALS = {
+  "youprice-conso-ios": {
+    status: "Application indépendante en développement",
+    hero: {
+      src: "/projects/youprice-conso.webp", width: 1600, height: 1000,
+      alt: "Widget Internet de l’application avec 67,6 Go restants sur un forfait de 100 Go.",
+    },
+    galleryTitle: "Du choix du compteur à l’écran verrouillé",
+    gallery: [
+      {
+        src: "/projects/youprice-conso/apercus.webp", width: 2000, height: 1200,
+        title: "Essayer les widgets dans l’application",
+        alt: "Trois aperçus sur iPhone avec le suivi Internet en France, la vue complète en mode sombre et le forfait en UE et DOM.",
+        caption: "Passer d’une ligne ou d’une zone à l’autre et comparer les formats avant d’installer son widget. Les relevés présentés ici sont fictifs.",
+      },
+      {
+        src: "/projects/youprice-conso/jauges.webp", width: 1200, height: 900,
+        title: "Consommé ou restant ?",
+        alt: "Le même relevé en mode clair et en mode sombre, avec 32,4 Go utilisés ou 67,6 Go restants.",
+        caption: "Choisir la valeur à mettre en avant. Le remplissage de la jauge suit ce choix.",
+      },
+      {
+        src: "/projects/youprice-conso/verrouillage.webp", width: 1200, height: 900,
+        title: "Un aperçu sans déverrouiller l’iPhone",
+        alt: "Le widget rond indique 67,6 Go restants. Le rectangle regroupe Internet, les SMS et les appels.",
+        caption: "Ici, le rond affiche le solde Internet et le rectangle regroupe les trois compteurs. Le numéro de téléphone reste masqué.",
+      },
+    ],
+  },
   "blindset-studio": {
+    galleryTitle: "Du travail de préparation à la soirée",
     status: "Bêta publique gratuite",
     hero: {
       src: "/projects/blindset-studio/cockpit.webp",

@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import Image from "next/image";
 
-export default function ProjectGallery({ items }) {
+export default function ProjectGallery({ title, items }) {
   const dialog = useRef(null);
   const [selected, setSelected] = useState(items[0]);
 
@@ -13,7 +13,7 @@ export default function ProjectGallery({ items }) {
   return (
     <section className="project-gallery" aria-labelledby="project-gallery-title">
       <p className="section-label">L’application en images</p>
-      <h2 id="project-gallery-title">Du travail de préparation à la soirée</h2>
+      <h2 id="project-gallery-title">{title}</h2>
       <div className="project-gallery-grid">
         {items.map((item, index) => (
           <figure key={item.src}>
