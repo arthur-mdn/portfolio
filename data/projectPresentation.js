@@ -33,12 +33,12 @@ export function getProjectContext(project) {
 
 export const PROJECT_VISUALS = {
   "youprice-conso-ios": {
-    status: "Application indépendante en développement",
+    status: "Application indépendante disponible sur l’App Store",
     hero: {
       src: "/projects/youprice-conso.webp", width: 1600, height: 1000,
       alt: "Widget Internet de l’application avec 67,6 Go restants sur un forfait de 100 Go.",
     },
-    galleryTitle: "Du choix du compteur à l’écran verrouillé",
+    galleryTitle: "Des widgets pour suivre sa consommation",
     gallery: [
       {
         src: "/projects/youprice-conso/apercus.webp", width: 2000, height: 1200,

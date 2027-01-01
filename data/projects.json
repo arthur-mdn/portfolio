@@ -7,7 +7,8 @@
     "description": "Retrouver sa consommation Internet, ses SMS et ses appels directement sur l’écran d’accueil ou l’écran verrouillé de son iPhone.\n\nCombien de Go me reste-t-il ce mois-ci ? Pour le savoir, je devais à chaque fois me reconnecter à l’espace client YouPrice et parfois attendre un code par e-mail. Une fois connecté, je perdais encore du temps à chercher le suivi de ma ligne dans une interface vieillissante où j’avais du mal à me repérer.\nJe trouvais ce parcours bien long et rébarbatif pour obtenir un seul chiffre. C’est ce qui m’a donné envie de l’afficher directement sur l’écran d’accueil de mon iPhone, dans un widget.\n\nAprès la connexion à l’espace client, l’utilisateur choisit sa ligne et retrouve ses compteurs dans l’application. Il peut prévisualiser les quatre formats de widgets avant de les ajouter à son écran.\nChaque widget se règle séparément. Je peux par exemple garder le solde de mon forfait Internet sur l’écran verrouillé et le détail des trois compteurs sur l’écran d’accueil. En déplacement, je peux aussi afficher l’enveloppe commune à l’Union européenne et aux DOM.",
     "image": "projects/youprice-conso.webp",
     "ogLayout": "cover",
-    "link": "",
+    "link": "https://apps.apple.com/us/app/conso-mobile-pour-youprice/id6854184139",
+    "linkLabel": "Télécharger sur l’App Store",
     "github": "",
     "youtube": [],
     "technos": [
@@ -16,7 +17,7 @@
     ],
     "tags": [],
     "date": "2026-12-29",
-    "status": "development",
+    "status": "online",
     "type": "Application mobile",
     "interesting": true,
     "facts": [
